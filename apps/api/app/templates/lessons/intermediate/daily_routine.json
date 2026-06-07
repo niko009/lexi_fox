@@ -1,0 +1,45 @@
+{
+  "template_id": "intermediate_daily_routine",
+  "level": "intermediate",
+  "topic": "daily_routine",
+  "title": "My daily routine",
+  "target_words": [
+    {
+      "word": "routine",
+      "translation": "rasporyadok"
+    },
+    {
+      "word": "usually",
+      "translation": "obychno"
+    },
+    {
+      "word": "prepare",
+      "translation": "gotovit"
+    }
+  ],
+  "activities": [
+    {
+      "activity_id": "listen_routine",
+      "type": "listening",
+      "prompt_text": "Listen: I usually prepare my lessons before dinner."
+    },
+    {
+      "activity_id": "speak_routine",
+      "type": "speaking",
+      "prompt_text": "Say: I usually prepare my lessons before dinner.",
+      "expected_answer": "I usually prepare my lessons before dinner."
+    },
+    {
+      "activity_id": "word_usually",
+      "type": "vocabulary",
+      "prompt_text": "Remember the word usually.",
+      "word": "usually",
+      "translation": "obychno"
+    },
+    {
+      "activity_id": "dialogue_routine",
+      "type": "dialogue",
+      "prompt_text": "Describe your daily routine to LexiFox."
+    }
+  ]
+}

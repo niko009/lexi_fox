@@ -1,0 +1,45 @@
+{
+  "template_id": "elementary_school_day",
+  "level": "elementary",
+  "topic": "school",
+  "title": "My school day",
+  "target_words": [
+    {
+      "word": "classroom",
+      "translation": "klass"
+    },
+    {
+      "word": "teacher",
+      "translation": "uchitel"
+    },
+    {
+      "word": "homework",
+      "translation": "domashnee zadanie"
+    }
+  ],
+  "activities": [
+    {
+      "activity_id": "listen_school",
+      "type": "listening",
+      "prompt_text": "Listen: My teacher gives us homework in the classroom."
+    },
+    {
+      "activity_id": "speak_school",
+      "type": "speaking",
+      "prompt_text": "Say: My teacher gives us homework in the classroom.",
+      "expected_answer": "My teacher gives us homework in the classroom."
+    },
+    {
+      "activity_id": "word_homework",
+      "type": "vocabulary",
+      "prompt_text": "Remember the word homework.",
+      "word": "homework",
+      "translation": "domashnee zadanie"
+    },
+    {
+      "activity_id": "dialogue_school",
+      "type": "dialogue",
+      "prompt_text": "Talk with LexiFox about your favorite lesson at school."
+    }
+  ]
+}

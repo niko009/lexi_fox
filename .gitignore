@@ -1,0 +1,46 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+.python-version
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+coverage/
+.pnpm-store/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env
+.env
+.env.*
+!.env.example
+.env.local
+.env.*.local
+apps/api/.env
+apps/web/.env.local
+
+# Runtime / logs
+*.log
+tmp/
+temp/
+runtime/

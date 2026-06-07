@@ -1,0 +1,2 @@
+"""LexiFox API application package."""
+
